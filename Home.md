@@ -10,7 +10,6 @@ Making the process:
 A simple responsive web application that allows homeless youths to easily search for available accommodation then to quickly make a booking. Accommodation providers are provided with a simple interface to enter and track their bed vacancies plus a platform to receive accommodation enquiries. 
 
 ### Developers
-The team
 * Alex Arnold
 * Thai Nguyen 
 * Ben Chidlow
