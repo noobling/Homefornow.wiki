@@ -10,5 +10,17 @@ that the command line is actually easier to use for basic commands and gives you
 * Push your changes up to remote repo (The remote repo must be tracked): `git push origin branch-name`
 * Get changes from a remote tracking branch: `git pull origin remote-branch-name`
 
+### Life saving git commands also dangerous
+* Remove all changes in local branch and use remote branch instead `git reset --hard origin/branch-name`
+* Remove all changes from one branch and become another branch while maintaining history of old branch so other people who have that branch don't get messed up 
+```
+git checkout good-branch
+git merge --strategy=ours bad-branch # Creates a merge commit to store history of old branch
+git checkout bad-branch
+git merge good-branch
+```
+References: https://stackoverflow.com/questions/2763006/make-the-current-git-branch-a-master-branch, https://stackoverflow.com/questions/1628088/reset-local-repository-branch-to-be-just-like-remote-repository-head
+
+
 ### The git cheat sheet
 ![Git cheat sheet](https://github.com/noobling/anglicare-sprint-week/blob/master/wiki_assets/atlassian-git-cheatsheet.pdf "Git cheat sheet")
