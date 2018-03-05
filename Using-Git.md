@@ -20,7 +20,7 @@ git merge --strategy=ours bad-branch # Creates a merge commit to store history o
 git checkout bad-branch
 git merge good-branch
 ```
-* To remove commits even when you pushed remotely `git push origin <your_branch_name>/HEAD --force` you will need to be checked out on the specific commit you want to reset to. Only do this if others have not pulled/branched from the commit you need to change otherwise they will have to do some history rewriting.
+* To remove commits even when you pushed remotely `git push origin <your_branch_name>/HEAD --force` you will need to be checked out on the specific commit or correct branch state you want to reset to. Only do this if others have not pulled/branched from the commit you need to change otherwise they will have to do some history rewriting.
 
 References: https://stackoverflow.com/questions/2763006/make-the-current-git-branch-a-master-branch, https://stackoverflow.com/questions/1628088/reset-local-repository-branch-to-be-just-like-remote-repository-head
 
