@@ -12,6 +12,7 @@ that the command line is actually easier to use for basic commands and gives you
 
 ### Life saving git commands also dangerous
 * Remove all changes in local branch and use remote branch instead `git reset --hard origin/branch-name`
+* Go back to a specific commit `git reset --hard <sha1-commit-id>`
 * Remove all changes from one branch and become another branch while maintaining history of old branch so other people who have that branch don't get messed up 
 ```
 git checkout good-branch
